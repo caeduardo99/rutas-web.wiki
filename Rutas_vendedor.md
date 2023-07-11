@@ -1,3 +1,6 @@
+
+Documentación de lo que hace el codigo [views.py](https://github.com/caeduardo99/rutas-web/blob/main/rutas_vendedor/views.py)
+
 # Templates
 En esta sección se encuentran los archivos HTML de la aplicación, los cuales están conectados a sus respectivas vistas.
 
@@ -6,8 +9,6 @@ A continuación se muestra una lista de los archivos HTML:
 ![image](https://github.com/caeduardo99/rutas-web/assets/78270693/0e17d133-5370-44f3-86ee-b78d4f1d70af)
 
 # Static
-
-Documentación de lo que hace el codigo [views.py](https://github.com/caeduardo99/rutas-web/blob/main/rutas_vendedor/views.py)
 
 En esta sección se encuentran todos los archivos estáticos, como imágenes, gifs y estilos.
 
