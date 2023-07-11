@@ -1,3 +1,5 @@
+# Router
+
 El archivo `router.py` es importante para el enrutamiento mencionado en `Sii_seguridad`. Este enrutador se utiliza para controlar todas las operaciones de la base de datos en modelos para diferentes bases de datos. En caso de que una aplicación no esté configurada en `settings.DATABASE_APPS_MAPPING`, el enrutador recurrirá a la base de datos predeterminada.
 
 Configuración en settings.py:
