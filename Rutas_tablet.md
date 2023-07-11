@@ -47,7 +47,7 @@ DATABASE_APPS_MAPPING = {
 }
 ```
 
-`Settings.py`
+# Settings
 
 El archivo settings.py contiene todos los ajustes del sitio. Aquí registramos todas las aplicaciones que creamos, la ubicación de nuestros archivos estáticos, los detalles de configuración de la base de datos, los host predeterminados o con una direccion ip fija o dominio
 
