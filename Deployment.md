@@ -18,8 +18,8 @@ python npm_service.py status (Verificar el estado del servicio)
 
 # Beneficios
 
-* Disponibilidad continua: Al ejecutar la API como un servicio, se asegura de que esté siempre en funcionamiento, incluso después de reiniciar el servidor. Esto garantiza una disponibilidad continua de la API, lo que puede mejorar la experiencia de los usuarios y evitar interrupciones no planificadas.
-* Ejecución en segundo plano: Al ejecutarse como un servicio de Windows, la API se ejecuta en segundo plano, sin necesidad de una sesión de usuario activa. Esto libera recursos del sistema y puede ayudar a optimizar el rendimiento general del servidor.
+* Disponibilidad continua: Al ejecutar la aplicacion como un servicio, se asegura de que esté siempre en funcionamiento, incluso después de reiniciar el servidor. Esto garantiza una disponibilidad continua de la aplicacion, lo que puede mejorar la experiencia de los usuarios y evitar interrupciones no planificadas.
+* Ejecución en segundo plano: Al ejecutarse como un servicio de Windows, la aplicacion se ejecuta en segundo plano, sin necesidad de una sesión de usuario activa. Esto libera recursos del sistema y puede ayudar a optimizar el rendimiento general del servidor.
 
 
 
