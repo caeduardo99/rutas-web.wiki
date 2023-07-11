@@ -1,3 +1,5 @@
+# Autenticacion_vista
+
 La app rutas_tablets se encarga exclusivamente del proceso de inicio de sesión (login) en la aplicación principal. Su objetivo principal es conectarse a la base de datos principal (main) y validar los usuarios del sistema SII4 (SQL Server).
 
 Para que esta app funcione correctamente, se requiere el archivo .env, el cual contiene las variables de entorno necesarias. Además, en el archivo settings.py, es importante asegurarse de que la app esté correctamente enrutada, ya que se trabaja con dos bases de datos diferentes.
