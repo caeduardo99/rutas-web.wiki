@@ -1,0 +1,3 @@
+# Documentación
+
+Esta app dentro de rutas_tablets se encarga solamente del login de la aplicación principal, es decir conectarse a la base de datos principal (main) y validar usuarios del SII4 (Sql Server), para que funcione esta app, es necesario el archivo .env que son las variables de entorno, ademas de que en el archivo settings.py debe estar ruteada ya que se trabaja con dos bd diferentes la main (login) y empresa 
