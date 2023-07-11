@@ -7,9 +7,6 @@ Puede instalarse utilizando
 pip install pywin32
 ```
 
-
-
-
 Abrir el terminal en modo administrador y ejecutar los siguientes comandos segun sean necesarios 
 
 ```
