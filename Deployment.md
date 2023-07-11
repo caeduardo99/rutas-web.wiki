@@ -1,5 +1,11 @@
 # Implementación de la aplicación como Servicio de Windows 
 
+En el service.py 
+
+DJANGO_PROJECT_PATH = sustituir ruta del archivo manage.py
+LOG_FILE_PATH = sustituir  ruta del log
+
+
 Biblioteca pywin32 instalada. 
 Puede instalarse utilizando 
 
@@ -10,10 +16,10 @@ pip install pywin32
 Abrir el terminal en modo administrador y ejecutar los siguientes comandos segun sean necesarios 
 
 ```
-python npm_service.py install (Instalar el Servicio)
-python npm_service.py start (Iniciar el Servicio)
-python npm_service.py stop (Detener el Servicio)
-python npm_service.py status (Verificar el estado del servicio)
+python service.py install (Instalar el Servicio)
+python service.py start (Iniciar el Servicio)
+python service.py stop (Detener el Servicio)
+python service.py status (Verificar el estado del servicio)
 ```
 
 # Beneficios
