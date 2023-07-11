@@ -2,9 +2,10 @@
 
 En el service.py 
 
+```
 DJANGO_PROJECT_PATH = sustituir ruta del archivo manage.py
 LOG_FILE_PATH = sustituir  ruta del log
-
+```
 
 Biblioteca pywin32 instalada. 
 Puede instalarse utilizando 
