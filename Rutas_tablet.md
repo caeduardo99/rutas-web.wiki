@@ -1,5 +1,3 @@
-# Explicación
-
 
 `router.py `
 
