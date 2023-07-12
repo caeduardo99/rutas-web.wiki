@@ -1,6 +1,6 @@
 # Implementación de la aplicación como Servicio de Windows 
 
-Documentación de lo que hace el codigo [service.py](https://github.com/caeduardo99/rutas-web/blob/main/service.py)
+Documentación del codigo [service.py](https://github.com/caeduardo99/rutas-web/blob/main/service.py)
 
 En el service.py 
 
